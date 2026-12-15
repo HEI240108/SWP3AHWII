@@ -10,3 +10,7 @@ Repository für das Fach **Softwareentwicklung und Projektmanagement (SWP)** bei
 4. **2026-09-22:** [Kapselung & Invarianten](./2026-09-22_HUE_Kapselung/) (Fahrzeug-Invarianten, kmStand kapseln, fail-fast)
 5. **2026-09-29:** [Schnittstellen als Vertrag](./2026-10-08_HUE_Interfaces/) (Produkt implements Comparable/Versendbar, Structural Typing)
 6. **2026-10-06:** [KM5 Zusammenfassung (Aufgaben 1–3)](./2026-10-06_HUE_KM5_Zusammenfassung/) (Vorhersagen zu Referenzsemantik & Invarianten, eigener Vertrag `Zahlbar`, Tests grün)
+
+## Stundenwiederholungen
+
+- **2026-11-09:** [Knowledge-Check: Security Awareness](./knowledge_3ahwii_2026-11-09.md) (Stundenwiederholung)
